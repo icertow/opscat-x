@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 项目说明书与使用教程
+    url: https://github.com/icertow/opscat-x/blob/main/README.md
+    about: 查看安装指南、各模块操作说明与常见问题排查
+  - name: ⚠️ 查看当前已知问题
+    url: https://github.com/icertow/opscat-x/blob/main/KNOWN_ISSUES.md
+    about: 确认问题是否已被记录以及临时规避方案
+  - name: 🔒 报告安全漏洞（私密通道）
+    url: https://github.com/icertow/opscat-x/security/advisories/new
+    about: 凭据泄露、越权或更新安全问题请通过私密安全通道上报

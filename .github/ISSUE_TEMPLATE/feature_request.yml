@@ -1,0 +1,24 @@
+name: ✨ 功能建议（Feature Request）
+description: 提出新功能想法、交互优化或平台适配建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你的使用场景与痛点
+      description: 描述在什么运维/开发场景下需要这个能力，目前是如何变通处理的
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望的实现方式
+      description: 你希望在哪个界面、以什么交互方式完成操作
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 参考案例或补充说明（可选）
+      description: 可附上截图或工作流示例
